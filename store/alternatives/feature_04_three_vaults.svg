@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF8E8"/>
+      <stop offset="1" stop-color="#E6E0D4"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8E8"/>
+      <stop offset="1" stop-color="#C4BFB4"/>
+    </linearGradient>
+    <radialGradient id="dialGrad" cx="38%" cy="32%">
+      <stop offset="0" stop-color="#FBE17B"/>
+      <stop offset="0.55" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#A08038"/>
+    </radialGradient>
+    <radialGradient id="dialInnerGrad" cx="40%" cy="35%">
+      <stop offset="0" stop-color="#FFF1B1"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5A4A36"/>
+      <stop offset="1" stop-color="#A08038"/>
+    </linearGradient>
+    <linearGradient id="goldShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBE17B"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#A08038"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dx="6" dy="8" result="off"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+  </defs>
+
+  <rect width="1024" height="500" fill="url(#bgGrad)"/>
+  
+  
+        <g transform="translate(90 180)">
+          
+    <g filter="url(#soft)">
+      <rect x="0" y="0" width="180.00" height="180.00" rx="28" fill="url(#bodyGrad)"/>
+      <rect x="18.00" y="23.40" width="144.00" height="133.20"
+            rx="19.60" fill="#E6E0D4"/>
+    </g>
+    <circle cx="12.60" cy="12.60" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="167.40" cy="12.60" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="12.60" cy="167.40" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="167.40" cy="167.40" r="2.34" fill="#A08038" opacity="0.55"/>
+    
+        <g transform="translate(90.00 172.44)">
+          <rect x="-41.40" y="-3.24" width="82.80"
+                height="6.48" rx="3.60" fill="#FFF8E8"
+                stroke="#A08038" stroke-opacity="0.25"/>
+          <circle cx="-41.40" cy="0" r="3.96"
+                  fill="#FFF8E8" stroke="#A08038" stroke-opacity="0.25"/>
+          <circle cx="41.40" cy="0" r="3.96"
+                  fill="#FFF8E8" stroke="#A08038" stroke-opacity="0.25"/>
+        </g>
+        
+    
+        </g>
+        <g transform="translate(180 258)">
+          
+    <g>
+      <circle r="55.0" fill="url(#dialGrad)"/>
+      <line x1="46.20" y1="0.00" x2="52.80" y2="0.00" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="44.63" y1="11.96" x2="51.00" y2="13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="40.01" y1="23.10" x2="45.73" y2="26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="32.67" y1="32.67" x2="37.34" y2="37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="23.10" y1="40.01" x2="26.40" y2="45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="11.96" y1="44.63" x2="13.67" y2="51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="0.00" y1="46.20" x2="0.00" y2="52.80" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="-11.96" y1="44.63" x2="-13.67" y2="51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-23.10" y1="40.01" x2="-26.40" y2="45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-32.67" y1="32.67" x2="-37.34" y2="37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-40.01" y1="23.10" x2="-45.73" y2="26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-44.63" y1="11.96" x2="-51.00" y2="13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-46.20" y1="0.00" x2="-52.80" y2="0.00" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="-44.63" y1="-11.96" x2="-51.00" y2="-13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-40.01" y1="-23.10" x2="-45.73" y2="-26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-32.67" y1="-32.67" x2="-37.34" y2="-37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-23.10" y1="-40.01" x2="-26.40" y2="-45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-11.96" y1="-44.63" x2="-13.67" y2="-51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-0.00" y1="-46.20" x2="-0.00" y2="-52.80" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="11.96" y1="-44.63" x2="13.67" y2="-51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="23.10" y1="-40.01" x2="26.40" y2="-45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="32.67" y1="-32.67" x2="37.34" y2="-37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="40.01" y1="-23.10" x2="45.73" y2="-26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="44.63" y1="-11.96" x2="51.00" y2="-13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+      <g transform="rotate(-30)">
+        <line x1="0" y1="0" x2="0" y2="-37.40" stroke="#3A2C00"
+              stroke-width="3.30" stroke-linecap="round"/>
+        <circle cx="0" cy="-37.40" r="3.30" fill="#3A2C00"/>
+      </g>
+      <circle r="12.10" fill="url(#dialInnerGrad)"/>
+      <circle r="5.45" fill="#3A2C00"/>
+    </g>
+    
+        </g>
+        
+        <g transform="translate(422 180)">
+          
+    <g filter="url(#soft)">
+      <rect x="0" y="0" width="180.00" height="180.00" rx="28" fill="url(#bodyGrad)"/>
+      <rect x="18.00" y="23.40" width="144.00" height="133.20"
+            rx="19.60" fill="#E6E0D4"/>
+    </g>
+    <circle cx="12.60" cy="12.60" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="167.40" cy="12.60" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="12.60" cy="167.40" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="167.40" cy="167.40" r="2.34" fill="#A08038" opacity="0.55"/>
+    
+        <g transform="translate(90.00 172.44)">
+          <rect x="-41.40" y="-3.24" width="82.80"
+                height="6.48" rx="3.60" fill="#FFF8E8"
+                stroke="#A08038" stroke-opacity="0.25"/>
+          <circle cx="-41.40" cy="0" r="3.96"
+                  fill="#FFF8E8" stroke="#A08038" stroke-opacity="0.25"/>
+          <circle cx="41.40" cy="0" r="3.96"
+                  fill="#FFF8E8" stroke="#A08038" stroke-opacity="0.25"/>
+        </g>
+        
+    
+        </g>
+        <g transform="translate(512 258)">
+          
+    <g>
+      <circle r="55.0" fill="url(#dialGrad)"/>
+      <line x1="46.20" y1="0.00" x2="52.80" y2="0.00" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="44.63" y1="11.96" x2="51.00" y2="13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="40.01" y1="23.10" x2="45.73" y2="26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="32.67" y1="32.67" x2="37.34" y2="37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="23.10" y1="40.01" x2="26.40" y2="45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="11.96" y1="44.63" x2="13.67" y2="51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="0.00" y1="46.20" x2="0.00" y2="52.80" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="-11.96" y1="44.63" x2="-13.67" y2="51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-23.10" y1="40.01" x2="-26.40" y2="45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-32.67" y1="32.67" x2="-37.34" y2="37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-40.01" y1="23.10" x2="-45.73" y2="26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-44.63" y1="11.96" x2="-51.00" y2="13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-46.20" y1="0.00" x2="-52.80" y2="0.00" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="-44.63" y1="-11.96" x2="-51.00" y2="-13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-40.01" y1="-23.10" x2="-45.73" y2="-26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-32.67" y1="-32.67" x2="-37.34" y2="-37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-23.10" y1="-40.01" x2="-26.40" y2="-45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-11.96" y1="-44.63" x2="-13.67" y2="-51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-0.00" y1="-46.20" x2="-0.00" y2="-52.80" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="11.96" y1="-44.63" x2="13.67" y2="-51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="23.10" y1="-40.01" x2="26.40" y2="-45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="32.67" y1="-32.67" x2="37.34" y2="-37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="40.01" y1="-23.10" x2="45.73" y2="-26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="44.63" y1="-11.96" x2="51.00" y2="-13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+      <g transform="rotate(10)">
+        <line x1="0" y1="0" x2="0" y2="-37.40" stroke="#3A2C00"
+              stroke-width="3.30" stroke-linecap="round"/>
+        <circle cx="0" cy="-37.40" r="3.30" fill="#3A2C00"/>
+      </g>
+      <circle r="12.10" fill="url(#dialInnerGrad)"/>
+      <circle r="5.45" fill="#3A2C00"/>
+    </g>
+    
+        </g>
+        
+        <g transform="translate(754 180)">
+          
+    <g filter="url(#soft)">
+      <rect x="0" y="0" width="180.00" height="180.00" rx="28" fill="url(#bodyGrad)"/>
+      <rect x="18.00" y="23.40" width="144.00" height="133.20"
+            rx="19.60" fill="#E6E0D4"/>
+    </g>
+    <circle cx="12.60" cy="12.60" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="167.40" cy="12.60" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="12.60" cy="167.40" r="2.34" fill="#A08038" opacity="0.55"/><circle cx="167.40" cy="167.40" r="2.34" fill="#A08038" opacity="0.55"/>
+    
+        <g transform="translate(90.00 172.44)">
+          <rect x="-41.40" y="-3.24" width="82.80"
+                height="6.48" rx="3.60" fill="#FFF8E8"
+                stroke="#A08038" stroke-opacity="0.25"/>
+          <circle cx="-41.40" cy="0" r="3.96"
+                  fill="#FFF8E8" stroke="#A08038" stroke-opacity="0.25"/>
+          <circle cx="41.40" cy="0" r="3.96"
+                  fill="#FFF8E8" stroke="#A08038" stroke-opacity="0.25"/>
+        </g>
+        
+    
+        </g>
+        <g transform="translate(844 258)">
+          
+    <g>
+      <circle r="55.0" fill="url(#dialGrad)"/>
+      <line x1="46.20" y1="0.00" x2="52.80" y2="0.00" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="44.63" y1="11.96" x2="51.00" y2="13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="40.01" y1="23.10" x2="45.73" y2="26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="32.67" y1="32.67" x2="37.34" y2="37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="23.10" y1="40.01" x2="26.40" y2="45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="11.96" y1="44.63" x2="13.67" y2="51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="0.00" y1="46.20" x2="0.00" y2="52.80" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="-11.96" y1="44.63" x2="-13.67" y2="51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-23.10" y1="40.01" x2="-26.40" y2="45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-32.67" y1="32.67" x2="-37.34" y2="37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-40.01" y1="23.10" x2="-45.73" y2="26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-44.63" y1="11.96" x2="-51.00" y2="13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-46.20" y1="0.00" x2="-52.80" y2="0.00" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="-44.63" y1="-11.96" x2="-51.00" y2="-13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-40.01" y1="-23.10" x2="-45.73" y2="-26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-32.67" y1="-32.67" x2="-37.34" y2="-37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-23.10" y1="-40.01" x2="-26.40" y2="-45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-11.96" y1="-44.63" x2="-13.67" y2="-51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="-0.00" y1="-46.20" x2="-0.00" y2="-52.80" stroke="#3A2C00" stroke-width="2.5" stroke-linecap="round" opacity="0.85"/><line x1="11.96" y1="-44.63" x2="13.67" y2="-51.00" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="23.10" y1="-40.01" x2="26.40" y2="-45.73" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="32.67" y1="-32.67" x2="37.34" y2="-37.34" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="40.01" y1="-23.10" x2="45.73" y2="-26.40" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/><line x1="44.63" y1="-11.96" x2="51.00" y2="-13.67" stroke="#3A2C00" stroke-width="1.4" stroke-linecap="round" opacity="0.85"/>
+      <g transform="rotate(50)">
+        <line x1="0" y1="0" x2="0" y2="-37.40" stroke="#3A2C00"
+              stroke-width="3.30" stroke-linecap="round"/>
+        <circle cx="0" cy="-37.40" r="3.30" fill="#3A2C00"/>
+      </g>
+      <circle r="12.10" fill="url(#dialInnerGrad)"/>
+      <circle r="5.45" fill="#3A2C00"/>
+    </g>
+    
+        </g>
+        
+  <text x="512" y="60" text-anchor="middle"
+        font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="22"
+        fill="#A89878" letter-spacing="8">TEN LEVELS · ONE HEIST</text>
+  <text x="512" y="450" text-anchor="middle"
+        font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="64"
+        letter-spacing="-3" fill="url(#goldText)">VAULT</text>
+  
+</svg>

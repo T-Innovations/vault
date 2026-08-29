@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash logo: a simplified neumorphic vault dial. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Body -->
+    <path
+        android:pathData="M14,22 L94,22 A14,14 0 0 1 108,36 L108,86 A14,14 0 0 1 94,100 L14,100 A14,14 0 0 1 0,86 L0,36 A14,14 0 0 1 14,22 Z"
+        android:fillColor="#FFF8E8" />
+
+    <!-- Inner panel -->
+    <path
+        android:pathData="M22,32 L86,32 A8,8 0 0 1 94,40 L94,82 A8,8 0 0 1 86,90 L22,90 A8,8 0 0 1 14,82 L14,40 A8,8 0 0 1 22,32 Z"
+        android:fillColor="#E6E0D4" />
+
+    <!-- Dial -->
+    <path
+        android:pathData="M54,40 m-18,0 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0"
+        android:fillColor="#D4AF37" />
+    <path
+        android:pathData="M54,40 m-9,0 a9,9 0 1 0 18,0 a9,9 0 1 0 -18,0"
+        android:fillColor="#FBE17B" />
+    <path
+        android:pathData="M54,40 m-3,0 a3,3 0 1 0 6,0 a3,3 0 1 0 -6,0"
+        android:fillColor="#3A2C00" />
+</vector>

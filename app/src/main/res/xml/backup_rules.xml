@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Local progress is intentionally NOT migrated off-device via Auto Backup.
+  This is consistent with the Privacy Policy ("data stored locally only,
+  never sent to us or any third party").
+-->
+<full-backup-content>
+    <exclude domain="root" />
+    <exclude domain="file" />
+    <exclude domain="database" />
+    <exclude domain="sharedpref" />
+    <exclude domain="external" />
+</full-backup-content>

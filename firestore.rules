@@ -1,0 +1,51 @@
+rules_version = '2';
+
+// Vault — Cloud Firestore security rules.
+//
+// Starting point for the online modes (1-v-1 duels, Group Heist) + the global
+// oz leaderboard. Everything requires an authenticated user (Google Sign-In).
+// These are intentionally simple and readable; tighten field-level validation
+// before a large public launch.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // ── Leaderboard: anyone signed in can read; you may only write your row ──
+    match /leaderboard/{uid} {
+      allow read: if signedIn();
+      allow write: if signedIn()
+                   && request.auth.uid == uid
+                   && request.resource.data.oz is int
+                   && request.resource.data.name is string;
+    }
+
+    // ── Matchmaking queue: signed-in users post/claim open tickets ──────────
+    match /matchmaking/{ticket} {
+      allow read, create, update, delete: if signedIn();
+    }
+
+    // ── 1-v-1 duels + their guesses/chat subcollections ─────────────────────
+    match /duels/{id} {
+      allow read, create: if signedIn();
+      // Only the two matched players may mutate the match document.
+      allow update, delete: if signedIn()
+        && (!('players' in resource.data) || request.auth.uid in resource.data.players);
+
+      match /{document=**} {
+        allow read, write: if signedIn();
+      }
+    }
+
+    // ── Group Heists (2–4 players) + their guesses subcollection ─────────────
+    match /groupHeists/{id} {
+      allow read, create, update, delete: if signedIn();
+
+      match /{document=**} {
+        allow read, write: if signedIn();
+      }
+    }
+  }
+}

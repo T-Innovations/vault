@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme — Material3 light, edge-to-edge friendly. The Compose
+         layer takes over after first frame. -->
+    <style name="Theme.Vault" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/vault_bg</item>
+        <item name="android:navigationBarColor">@color/vault_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/vault_bg</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+    </style>
+
+    <!-- Splash theme drives the first frame icon + background via the
+         AndroidX SplashScreen API. -->
+    <style name="Theme.Vault.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/vault_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">400</item>
+        <item name="postSplashScreenTheme">@style/Theme.Vault</item>
+    </style>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon foreground: vault dial centered in 108×108dp safe area. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Body (slightly inset so it survives clipping to circle/squircle) -->
+    <path
+        android:pathData="M30,30 L78,30 A6,6 0 0 1 84,36 L84,78 A6,6 0 0 1 78,84 L30,84 A6,6 0 0 1 24,78 L24,36 A6,6 0 0 1 30,30 Z"
+        android:fillColor="#FFF8E8" />
+    <path
+        android:pathData="M34,38 L74,38 A4,4 0 0 1 78,42 L78,76 A4,4 0 0 1 74,80 L34,80 A4,4 0 0 1 30,76 L30,42 A4,4 0 0 1 34,38 Z"
+        android:fillColor="#E6E0D4" />
+    <!-- Dial -->
+    <path
+        android:pathData="M54,52 m-12,0 a12,12 0 1 0 24,0 a12,12 0 1 0 -24,0"
+        android:fillColor="#D4AF37" />
+    <path
+        android:pathData="M54,52 m-6,0 a6,6 0 1 0 12,0 a6,6 0 1 0 -12,0"
+        android:fillColor="#FBE17B" />
+    <path
+        android:pathData="M54,52 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0"
+        android:fillColor="#3A2C00" />
+    <!-- Bolts -->
+    <path android:pathData="M30,38 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0" android:fillColor="#A08038" />
+    <path android:pathData="M78,38 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0" android:fillColor="#A08038" />
+    <path android:pathData="M30,76 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0" android:fillColor="#A08038" />
+    <path android:pathData="M78,76 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0" android:fillColor="#A08038" />
+</vector>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mirrors the Compose VaultColors palette so non-Compose surfaces
+         (splash, manifest theme) match the in-app neumorphic look. -->
+    <color name="vault_bg">#E6E0D4</color>
+    <color name="vault_bg_dark">#C4BFB4</color>
+    <color name="vault_bg_light">#FFF8E8</color>
+    <color name="vault_text">#5A4A36</color>
+    <color name="vault_accent">#D4AF37</color>
+    <color name="vault_accent_lt">#FBE17B</color>
+    <color name="vault_accent_dk">#A08038</color>
+    <color name="vault_accent_ink">#3A2C00</color>
+</resources>

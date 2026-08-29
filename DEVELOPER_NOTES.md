@@ -13,42 +13,57 @@ this build. Cite this file in any policy review reply.
 ### Permissions and APIs that access sensitive information
 
 * **Source of truth:** `app/src/main/AndroidManifest.xml`.
-* **Status:** Manifest declares **zero** `<uses-permission>` elements
-  and the file contains a comment stating that fact, so a reviewer can
-  audit it in seconds.
+* **Status:** Declares `INTERNET` and `ACCESS_NETWORK_STATE` — both
+  *normal* (non-sensitive) permissions, used **only** by the optional
+  online features (Firebase Auth + Cloud Firestore). No runtime-prompt or
+  sensitive permission (location, contacts, storage, phone, camera, mic)
+  is requested.
 * **Sensitive permissions form:** Not applicable — no sensitive
   permission is requested.
-* **AD_ID permission:** *Not declared.* targetSdk is 35 and we ship no
+* **AD_ID permission:** *Not declared.* targetSdk is 36 and we ship no
   ads SDK; Play will not flag the missing permission.
+* **v1.2 change:** earlier builds shipped with zero permissions. v1.2 adds
+  the two network permissions above for online multiplayer + leaderboard.
 
 ### Data Safety form (Play Console → App content → Data safety)
 
-| Question                                                     | Answer                |
-| ------------------------------------------------------------ | --------------------- |
-| Does your app collect or share any of the required user data | **No**                |
-| Is all of the user data collected by your app encrypted in transit | N/A (no collection) |
-| Do you provide a way for users to request that their data is deleted | N/A (no collection) |
-| Does your app comply with the Families Policy                | Yes                   |
+Single-player collects nothing. The **online** modes (opt-in, only when the
+player signs in) process data via Google Firebase. Declare the online data:
+
+| Question                                                     | Answer                                   |
+| ------------------------------------------------------------ | ---------------------------------------- |
+| Does your app collect or share any of the required user data | **Yes** — for online play (opt-in)       |
+| Data types collected                                         | App activity (gameplay), in-app messages (chat), and a user/account identifier + name via Google sign-in |
+| Purpose                                                      | App functionality (multiplayer, leaderboard) |
+| Is all of the user data collected encrypted in transit       | **Yes** (Firebase HTTPS/TLS)             |
+| Do you provide a way for users to request data deletion      | Yes — don't sign in, or contact us; local progress resets in-app |
+| Does your app comply with the Families Policy                | Single-player yes; online is gated to 13+ |
 
 ### Target audience and content
 
-* **Target age group:** *Everyone* (5+).
-* **Apps designed for children:** Eligible (no ads, no IAPs, no data
-  collection, no third-party SDKs).
+* **Target age group:** **13+** because online play includes free-form
+  chat between strangers. (Single-player itself is all-ages.)
+* **Apps designed for children:** **Not** enrolled in Designed for
+  Families — the in-duel chat is user-generated content shared with
+  strangers, which disqualifies the Families programme.
 * **Ads:** No.
 * **In-app purchases:** No. The "oz" currency is virtual-only and is
   declared as such in the in-app Terms.
-* **Content rating questionnaire (IARC):** Answer No to every question
-  (no violence, no profanity, no controlled substances, no scary
-  themes, no user-generated content, no sharing, no location, no
-  digital purchases). Expected outcome: ESRB *Everyone*, PEGI 3,
-  USK 0, ACB G.
+* **Content rating questionnaire (IARC):** Answer **Yes** to "users can
+  interact / share content or info" and "in-app user-generated content /
+  chat" (online chat). No violence, profanity, controlled substances, or
+  digital purchases. Expect a low rating bumped by the
+  social/interactivity disclosure (e.g. ESRB *Everyone*, PEGI 3 with the
+  "users interact" interactive-elements label).
 
 ### Account creation / app access
 
-The reviewer will ask "How do users access your app?" The answer is
-**App functionality is not restricted**. No login, no gating, no
-external services to provide credentials for.
+The reviewer will ask "How do users access your app?" Answer: **all core
+functionality (single-player + offline duels) is available with no
+account**. Online multiplayer and the leaderboard are optional and use
+**Google Sign-In** (no app-specific username/password is created). If the
+reviewer needs to exercise online play, point them at Google sign-in;
+otherwise note that login is not required to review the app.
 
 ### Privacy Policy URL
 
@@ -57,7 +72,7 @@ and paste that URL into Play Console → App content → Privacy policy.
 Suggested URL pattern:
 
 ```
-https://t-innovations.github.io/vault/privacy.html
+https://t-innovations.github.io/vault-support/privacy-android.html
 ```
 
 ### News apps / COVID-19 / Government / Financial / Medical
@@ -67,33 +82,30 @@ finance, health, or news content.
 
 ## US export controls
 
-The app contains **no encryption functionality**:
+Vault implements **no proprietary cryptography**. The only encryption it
+uses is the standard **HTTPS/TLS** that the Google Play Services / Firebase
+SDKs use to reach Google's servers for the optional online features:
 
-* No `javax.crypto.*` is referenced.
-* No TLS / HTTPS / SSL — there is no `INTERNET` permission, so no
-  socket can be opened.
-* No native cryptographic libraries are bundled.
+* No `javax.crypto.*` is referenced in app code.
+* No custom/native cryptographic libraries are bundled.
 * No DRM, no signed assets, no licence-check call.
+* Network traffic is limited to Firebase Auth + Cloud Firestore over TLS.
 
-That puts Vault outside the scope of the US Export Administration
-Regulations (EAR) Category 5, Part 2 (Information Security). It is
-**EAR99 / not subject to the EAR's encryption controls**, and no
-encryption registration or self-classification report is required.
-
-Google Play does not currently surface a separate "encryption export
-compliance" form (the way Apple's App Store does), but for completeness
-the manifest carries an in-source declaration:
+Apps whose only cryptography is standard, platform-provided TLS used to
+secure network connections are treated as using exempt/ancillary encryption
+under EAR §740.17(b)(1) (mass-market). No encryption registration or
+self-classification report is required for this use. The manifest carries an
+in-source declaration for reviewers:
 
 ```xml
 <meta-data
     android:name="com.tinnovations.vault.EXPORT_COMPLIANCE"
-    android:value="no_encryption_used" />
+    android:value="standard_https_only" />
 ```
 
-If you later add **any** code that encrypts user data — even a Room
-database with `SQLCipher`, or `EncryptedSharedPreferences` — re-evaluate
-this section before shipping. The current "no encryption" answer is what
-makes the export side trivial.
+If you later add **proprietary** encryption (e.g. `SQLCipher`,
+`EncryptedSharedPreferences`, or your own crypto), re-evaluate this section
+before shipping.
 
 ### Sanctioned destinations
 

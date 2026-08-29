@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Vault — The Heist Game
+  Developer: T-Innovations
+  Package: com.tinnovations.vault
+
+  Compliance notes (see /DEVELOPER_NOTES.md for the full write-up):
+
+    • INTERNET + ACCESS_NETWORK_STATE are requested ONLY for the optional
+      online multiplayer modes (Round-by-round, Sprint, Group Heist), in-duel
+      chat, and the global oz leaderboard — all powered by Firebase
+      Authentication (Google Sign-In) + Cloud Firestore. Single-player and the
+      offline duels never touch the network.
+    • Data Safety (Play Console): when signed in for online play we process a
+      Google account identifier + display name and gameplay/chat messages. See
+      the in-app Privacy Policy and PRIVACY.md. Single-player collects nothing.
+    • US export: standard platform HTTPS via Google Play services only; no
+      proprietary cryptography. Self-classified as exempt.
+    • android:allowBackup="false" + dataExtractionRules — local progress is
+      intentionally not migrated off-device.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Required by Firebase Auth + Cloud Firestore for online play only. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".VaultApplication"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:hasFragileUserData="false"
+        android:supportsRtl="true"
+        android:hardwareAccelerated="true"
+        android:theme="@style/Theme.Vault.Splash"
+        tools:targetApi="36">
+
+        <!--
+          Export classification self-declaration. Not consumed by the OS;
+          included as in-source documentation for code reviewers and auditors.
+        -->
+        <meta-data
+            android:name="com.tinnovations.vault.EXPORT_COMPLIANCE"
+            android:value="standard_https_only" />
+        <meta-data
+            android:name="com.tinnovations.vault.DATA_COLLECTED"
+            android:value="online_only_account_id_displayname_gameplay_chat" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
+            android:launchMode="singleTask"
+            android:theme="@style/Theme.Vault.Splash"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+    <queries />
+</manifest>
